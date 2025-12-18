@@ -1,0 +1,8 @@
+paths:
+  data_path: ./data/New_York_City_Taxi_Trip_Duration.zip
+  db_path: ./data/trip_duration.db
+  model_path: ./model-registry/trip_duration.model
+  model_custom_path: ./model-registry/custom_trip_duration.model
+  artifacts_path: ./model-registry/trip_duration_artifacts.pkl
+ml:
+  random_state: 42

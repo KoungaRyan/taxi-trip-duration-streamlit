@@ -1,0 +1,4 @@
+paths:
+  db_path: ./../data/trip_duration.db
+  model_path: ./../model-registry/trip_duration.model
+  model_custom_path: ./../model-registry/custom_trip_duration.model
